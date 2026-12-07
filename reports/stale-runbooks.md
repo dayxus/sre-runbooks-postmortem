@@ -1,6 +1,6 @@
 # Runbooks pendentes de revisão
 
-- Executado em: 2026-11-30 19:26:31 (UTC)
+- Executado em: 2026-12-07 19:49:57 (UTC)
 - Janela de revisão: 180 dias
 - Runbooks dentro da janela: 16
 - Runbooks vencidos: 0

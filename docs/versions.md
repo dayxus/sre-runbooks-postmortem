@@ -8,9 +8,9 @@ diferença real.
 <!-- BEGIN GENERATED VERSIONS -->
 | Componente | Versão estável | Verificado em (UTC) | Fonte |
 | --- | --- | --- | --- |
-| Kubernetes | `1.37.3` | 2026-11-30 | https://dl.k8s.io/release/stable.txt |
-| kubectl | `1.37.3` | 2026-11-30 | https://dl.k8s.io/release/stable.txt |
-| AWS CLI v2 | `2.42.7` | 2026-11-30 | https://github.com/aws/aws-cli/releases |
+| Kubernetes | `1.37.3` | 2026-12-07 | https://dl.k8s.io/release/stable.txt |
+| kubectl | `1.37.3` | 2026-12-07 | https://dl.k8s.io/release/stable.txt |
+| AWS CLI v2 | `2.43.4` | 2026-12-07 | https://github.com/aws/aws-cli/releases |
 <!-- END GENERATED VERSIONS -->
 
 ## Por que isso existe
