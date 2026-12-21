@@ -1,6 +1,6 @@
 # Auditoria de links externos
 
-- Executado em: 2026-12-15 02:01:53 (UTC)
+- Executado em: 2026-12-21 15:40:57 (UTC)
 - Arquivos varridos: 26
 - URLs únicas verificadas: 55
 - URLs mortas: 0
